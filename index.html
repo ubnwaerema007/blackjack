@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blackjack Game</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <h1>Blackjack</h1>
+    <div id="resultMsg" class="displays">Start a new Game</div>
+    <div class="displays">Cards: <span id="card"></span> </div>
+    <div class="displays">Sum: <span id="sum"></span></div>
+
+    <div id="btnContainer">
+      <button id="startGame" type="button">START GAME</button>
+      <button id="newCard" type="button">NEW CARD</button>
+      <button id="reset" type="button" class="hidden" >RESET GAME</button>
+    </div>
+
+    <div id="rewardMsg" class="displays">Player Reward</div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

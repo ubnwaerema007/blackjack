@@ -1,0 +1,71 @@
+*, *::after, *::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  text-align: center;
+  margin-top: 50px;
+}
+
+main {
+  width: min(80%, 340px);
+  border: 2px solid green;
+  margin: auto;
+  background: linear-gradient(#034c09 0%, #02820a 55%, #014507 100%);
+  border-radius: 5px;
+  padding: 30px;
+}
+
+h1 {
+  color: #d4a017;
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.displays {
+  color: #fff;
+  font-weight: bold;
+  font-size: 1.1rem;
+  padding: 10px;
+}
+
+#resultMsg {
+  font-style: italic;
+}
+
+#btnContainer {
+  display: flex;
+  flex-direction: column;
+  margin: 20px;
+}
+
+button {
+  width: 150px;
+  margin: 2px auto;
+  background: #d4a017;
+  color: #035c2b;
+  padding: 5px;
+  font-weight: 600;
+  cursor: pointer;
+  border: 2px solid #d4a017;
+  border-radius: 3px;
+  transition: all 0.2s ease-in;
+}
+
+button:hover {
+  transform: scale(1.02);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+.hidden {
+  display: none;
+}
+
+#rewardMsg {
+  margin-bottom: -20px;
+}
